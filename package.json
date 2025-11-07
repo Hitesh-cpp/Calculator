@@ -1,6 +1,7 @@
 {
-  "name": "NewApp0",
+  "name": "Calculator",
   "version": "0.0.1",
+  "icon": "./assest/me.jpeg",
   "private": true,
   "scripts": {
     "android": "react-native run-android",
